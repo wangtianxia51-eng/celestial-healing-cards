@@ -1,0 +1,17 @@
+{
+  "name": "星月療癒卡",
+  "short_name": "星月療癒卡",
+  "description": "正念療癒情緒語句牌卡：左牌釋放、右牌注入。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0515",
+  "theme_color": "#0d0618",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
