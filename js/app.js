@@ -98,6 +98,7 @@
   async function startDraw() {
     if (phase === 'busy' || phase === 'ready') return;
     Sound.unlock();
+    Sound.draw();
     phase = 'busy';
     drawBtn.hidden = true;
     afterActions.hidden = true;
@@ -114,7 +115,6 @@
 
     setHint('洗牌中<br>讓宇宙為你挑選此刻的訊息');
     spread.classList.add('shuffling');
-    Sound.shuffle();
     await wait(1350);
     spread.classList.remove('shuffling');
 

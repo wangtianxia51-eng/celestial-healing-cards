@@ -1,5 +1,5 @@
 /* 星月療癒卡 — 離線快取。修改任何檔案後，把 VERSION 加一，手機才會更新。 */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = `celestial-cards-${VERSION}`;
 const FONT_CACHE = 'celestial-cards-fonts';
 const SHELL = [
